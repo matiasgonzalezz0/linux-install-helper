@@ -2,6 +2,7 @@
 wlogout
 wallust-git
 waybar-git
+piper-tts
 
 # Compression
 rar
