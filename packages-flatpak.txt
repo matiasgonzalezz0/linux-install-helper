@@ -13,5 +13,6 @@ com.obsproject.Studio
 org.onlyoffice.desktopeditors
 
 # Dev
+md.obsidian.Obsidian
 com.getpostman.Postman
 io.dbeaver.DBeaverCommunity

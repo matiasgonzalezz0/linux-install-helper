@@ -82,6 +82,7 @@ code
 pnpm
 nvm
 chromium
+obsidian
 
 # Virtual machines (Remember to add the user to the vboxusers group)
 virtualbox
